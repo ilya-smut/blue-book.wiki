@@ -11,7 +11,7 @@
 [ http://localhost:5000]( http://localhost:5000)
 
 ### Enter your Google Gemini token
-<img src="https://github.com/ilya-smut/blue-book/blob/main/examples/screenshots/token%20entry.png" width="600" height="300">
+<img src="https://github.com/ilya-smut/blue-book/blob/main/examples/screenshots/token%20entry.png" width="600" height="292">
 
 ### Generate questions
 <img src="https://github.com/ilya-smut/blue-book/blob/main/examples/screenshots/header.png" width="600" height="270"><br><br>
