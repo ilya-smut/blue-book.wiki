@@ -14,14 +14,14 @@
 <img src="https://github.com/ilya-smut/blue-book/blob/main/examples/screenshots/token%20entry.png" width="600" height="292">
 
 ### Generate questions
-<img src="https://github.com/ilya-smut/blue-book/blob/main/examples/screenshots/header.png" width="600" height="270"><br><br>
+<img src="https://github.com/ilya-smut/blue-book/blob/main/examples/screenshots/header.png" width="600" height="319"><br><br>
 You can generate general examination questions by leaving the topic input box empty:<br><br>
-<img src="https://github.com/ilya-smut/blue-book/blob/main/examples/screenshots/generate-general.png" width="450" height="480">
+<img src="https://github.com/ilya-smut/blue-book/blob/main/examples/screenshots/generate-general.png" width="450" height="470">
 <br><br>
 Alternatively, you can specify a specific topic for questions:<br><br>
-<img src="https://github.com/ilya-smut/blue-book/blob/main/examples/screenshots/questions.png" width="450" height="450">
+<img src="https://github.com/ilya-smut/blue-book/blob/main/examples/screenshots/questions.png" width="450" height="440">
 
 ### Now you can submit and check your answers
-<img src="https://github.com/ilya-smut/blue-book/blob/main/examples/screenshots/Answer%20check.png" width="450" height="400">
+<img src="https://github.com/ilya-smut/blue-book/blob/main/examples/screenshots/Answer%20check.png" width="450" height="440">
 
 ### And generate more questions! 
